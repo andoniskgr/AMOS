@@ -1,0 +1,59 @@
+{
+  "indexes": [
+{
+  "collectionGroup": "aircraft",
+  "queryScope": "COLLECTION",
+  "fields": [
+    { "fieldPath": "registration", "order": "ASCENDING" }
+  ]
+},
+    {
+      "collectionGroup": "compliance",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "aircraftId", "order": "ASCENDING" },
+        { "fieldPath": "completedAt", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "compliance",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "aircraftId", "order": "ASCENDING" },
+        { "fieldPath": "taskDefinitionId", "order": "ASCENDING" },
+        { "fieldPath": "completedAt", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "compliance",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "completedAt", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "taskDefinitions",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "name", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "nextDue",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "status", "order": "ASCENDING" },
+        { "fieldPath": "updatedAt", "order": "DESCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "nextDue",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "aircraftId", "order": "ASCENDING" },
+        { "fieldPath": "updatedAt", "order": "DESCENDING" }
+      ]
+    }
+  ],
+  "fieldOverrides": []
+}

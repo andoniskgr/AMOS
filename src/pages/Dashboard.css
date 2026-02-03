@@ -1,0 +1,132 @@
+.dashboard h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.75rem;
+  color: #eaeaea;
+}
+
+.dashboard-intro {
+  margin: 0 0 1.5rem 0;
+  color: #a2a8b8;
+  font-size: 0.95rem;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+}
+
+.dashboard-card {
+  display: block;
+  padding: 1.25rem;
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 10px;
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.dashboard-card:hover {
+  border-color: #e94560;
+  background: #252540;
+}
+
+.dashboard-card h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: #e94560;
+}
+
+.dashboard-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #a2a8b8;
+}
+
+.dashboard-due {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #2a2a4a;
+}
+
+.dashboard-due .page-header {
+  margin-bottom: 1rem;
+}
+
+.dashboard-due h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #eaeaea;
+}
+
+.dashboard-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.filter-select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #2a2a4a;
+  border-radius: 6px;
+  background: #1a1a2e;
+  color: #eaeaea;
+  font-size: 0.9rem;
+}
+
+.dashboard-loading {
+  margin: 0;
+  color: #a2a8b8;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.badge-overdue {
+  background: rgba(233, 69, 96, 0.3);
+  color: #e94560;
+}
+
+.badge-due_soon {
+  background: rgba(255, 193, 7, 0.2);
+  color: #ffc107;
+}
+
+.badge-ok {
+  background: rgba(40, 167, 69, 0.2);
+  color: #28a745;
+}
+
+.dashboard-by-aircraft {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #2a2a4a;
+}
+
+.dashboard-by-aircraft h2 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.25rem;
+  color: #eaeaea;
+}
+
+.dashboard-by-aircraft .dashboard-intro {
+  margin-bottom: 1rem;
+}
+
+.select-aircraft-label {
+  display: block;
+  margin-bottom: 1rem;
+  color: #a2a8b8;
+  font-size: 0.9rem;
+}
+
+.select-aircraft {
+  margin-top: 0.35rem;
+  margin-left: 0;
+}

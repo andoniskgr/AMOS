@@ -1,0 +1,6 @@
+.task-list .data-table .desc {
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

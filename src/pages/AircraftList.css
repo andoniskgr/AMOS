@@ -1,0 +1,101 @@
+.page-loading,
+.page-error {
+  padding: 1rem 0;
+}
+.page-error {
+  color: #e94560;
+  margin-bottom: 1rem;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.page-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #eaeaea;
+}
+
+.btn-primary {
+  background: #e94560;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-primary:hover {
+  background: #c73e54;
+}
+.btn-secondary {
+  background: #2a2a4a;
+  color: #eaeaea;
+  border: 1px solid #3a3a5a;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-secondary:hover {
+  background: #3a3a5a;
+}
+.btn-sm {
+  padding: 0.35rem 0.6rem;
+  font-size: 0.85rem;
+  margin-right: 0.5rem;
+  background: #2a2a4a;
+  color: #eaeaea;
+  border: 1px solid #3a3a5a;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.btn-sm:hover {
+  background: #3a3a5a;
+}
+.btn-sm.btn-danger {
+  color: #e94560;
+  border-color: #e94560;
+}
+.btn-sm.btn-danger:hover {
+  background: rgba(233, 69, 96, 0.2);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  border: 1px solid #2a2a4a;
+  border-radius: 8px;
+  background: #1a1a2e;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.data-table th,
+.data-table td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #2a2a4a;
+}
+.data-table th {
+  color: #a2a8b8;
+  font-weight: 600;
+  background: #16213e;
+}
+.data-table td {
+  color: #eaeaea;
+}
+.data-table tbody tr:hover {
+  background: #252540;
+}
+.data-table .actions {
+  white-space: nowrap;
+}
+
+.aircraft-list {
+  padding: 0;
+}

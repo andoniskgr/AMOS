@@ -1,0 +1,12 @@
+.page-placeholder {
+  padding: 1rem 0;
+}
+.page-placeholder h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+  color: #eaeaea;
+}
+.page-placeholder p {
+  margin: 0;
+  color: #a2a8b8;
+}

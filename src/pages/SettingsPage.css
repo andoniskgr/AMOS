@@ -1,0 +1,58 @@
+.settings-page h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.5rem;
+  color: #eaeaea;
+}
+
+.settings-intro {
+  margin: 0 0 1.5rem 0;
+  color: #a2a8b8;
+  font-size: 0.95rem;
+}
+
+.settings-form {
+  max-width: 420px;
+}
+
+.settings-form label {
+  display: block;
+  margin-bottom: 1.25rem;
+  color: #a2a8b8;
+  font-size: 0.9rem;
+}
+
+.settings-form input {
+  width: 100%;
+  margin-top: 0.35rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #2a2a4a;
+  border-radius: 6px;
+  background: #1a1a2e;
+  color: #eaeaea;
+  box-sizing: border-box;
+}
+
+.settings-form input:focus {
+  outline: none;
+  border-color: #e94560;
+}
+
+.settings-form .hint {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.8rem;
+  color: #6c7580;
+}
+
+.settings-message {
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  background: rgba(40, 167, 69, 0.2);
+  color: #28a745;
+}
+
+.settings-form .btn-primary {
+  margin-top: 0.5rem;
+}

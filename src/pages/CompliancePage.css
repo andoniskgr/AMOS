@@ -1,0 +1,49 @@
+.compliance-page h2 {
+  margin: 1rem 0 0.75rem 0;
+  font-size: 1.1rem;
+  color: #eaeaea;
+}
+
+.compliance-form-wrap {
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1.5rem;
+}
+
+.compliance-form label {
+  display: block;
+  margin-bottom: 1rem;
+  color: #a2a8b8;
+  font-size: 0.9rem;
+}
+
+.compliance-form input,
+.compliance-form select {
+  width: 100%;
+  max-width: 320px;
+  margin-top: 0.35rem;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #2a2a4a;
+  border-radius: 6px;
+  background: #0f0f1a;
+  color: #eaeaea;
+  box-sizing: border-box;
+}
+
+.compliance-form input:focus,
+.compliance-form select:focus {
+  outline: none;
+  border-color: #e94560;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.recent-compliance {
+  margin-top: 1.5rem;
+}
